@@ -47,4 +47,5 @@
 ## 7. Bonus Features
 
 * Users and Musicians can leave comments on reviews
+* Users can follow musicians
 * Seeds from Spotify API
