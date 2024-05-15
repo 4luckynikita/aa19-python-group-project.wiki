@@ -6,6 +6,8 @@
 |-------------|-----------|-----------------------------|
 | id          | integer   | not null, primary key       |
 | name        | string    | not null                    |
+| email          | string    | not null, unique             |
+| password_hash  | string    | not null                     |
 | genre       | string    |                             |
 | description | text      |                             |
 | created_at  | datetime  | not null, default: `now()`  |
