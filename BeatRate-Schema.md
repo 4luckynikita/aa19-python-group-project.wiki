@@ -1,4 +1,4 @@
-![Schema](https://github.com/4luckynikita/aa19-python-group-project/blob/main/practice/app/static/images/BeatRateSchema5img.jpg)
+![Schema](https://github.com/4luckynikita/aa19-python-group-project/blob/main/practice/app/static/images/BeatRateSchema6_00002.jpg)
 
 # **Database Schema**
 
