@@ -68,6 +68,8 @@
 | username       | string    | not null, unique           |
 | email          | string    | not null, unique           |
 | password_hash  | string    | not null                   |
+| first_name     | string    | not null                   |
+| last_name      | string    | not null                   |
 | bio            | text      |                            |
 | image_url      | string    |                            |
 | created_at     | datetime  | not null, default: `now()` |
