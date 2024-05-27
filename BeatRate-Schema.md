@@ -1,27 +1,29 @@
-![Schema](https://github.com/4luckynikita/aa19-python-group-project/blob/main/practice/app/static/images/BeatRateSchema6_00002.jpg)
-
 # **Database Schema**
 
-## `musicians`
+## `users`
 
-| column name  | data type | details                    |
-|--------------|-----------|----------------------------|
-| id           | integer   | not null, primary key      |
-| name         | string    | not null                   |
-| email        | string    | not null, unique           |
-| password_hash| string    | not null                   |
-| genre        | string    |                            |
-| description  | text      |                            |
-| image_url    | string    |                            |
-| created_at   | datetime  | not null, default: `now()` |
-| updated_at   | datetime  | not null, default: `now()` |
+| column name    | data type | details                    |
+|----------------|-----------|----------------------------|
+| id             | integer   | not null, primary key, autoincrement |
+| is_musician    | boolean   | default: `false`           |
+| name           | string    |                            |
+| username       | string    | unique                     |
+| email          | string    | not null, unique           |
+| hashed_password| string    | not null                   |
+| first_name     | string    |                            |
+| last_name      | string    |                            |
+| genre          | string    |                            |
+| description    | text      |                            |
+| image_url      | string    |                            |
+| created_at     | datetime  | not null, default: `now()` |
+| updated_at     | datetime  | not null, default: `now()` |
 
 ## `albums`
 
 | column name  | data type | details                    |
 |--------------|-----------|----------------------------|
 | id           | integer   | not null, primary key      |
-| musician_id  | integer   | not null, foreign key      |
+| user_id      | integer   | not null, foreign key      |
 | title        | string    | not null                   |
 | release_date | date      |                            |
 | description  | text      |                            |
@@ -29,7 +31,7 @@
 | created_at   | datetime  | not null, default: `now()` |
 | updated_at   | datetime  | not null, default: `now()` |
 
-* `musician_id` references `musicians` table
+* `user_id` references `users` table
 
 ## `songs`
 
@@ -52,28 +54,14 @@
 | id               | integer   | not null, primary key      |
 | user_id          | integer   | not null, foreign key      |
 | reviewable_type  | string    | not null                   |
-| reviewable_id    | integer   | not null                   |
+| album_id         | integer   | foreign key                |
 | rating           | integer   |                            |
 | comment          | text      |                            |
 | created_at       | datetime  | not null, default: `now()` |
 | updated_at       | datetime  | not null, default: `now()` |
 
 * `user_id` references `users` table
-
-## `users`
-
-| column name    | data type | details                    |
-|----------------|-----------|----------------------------|
-| id             | integer   | not null, primary key      |
-| username       | string    | not null, unique           |
-| email          | string    | not null, unique           |
-| password_hash  | string    | not null                   |
-| first_name     | string    | not null                   |
-| last_name      | string    | not null                   |
-| bio            | text      |                            |
-| image_url      | string    |                            |
-| created_at     | datetime  | not null, default: `now()` |
-| updated_at     | datetime  | not null, default: `now()` |
+* `album_id` references `albums` table
 
 ## `followed_musicians`
 
@@ -85,7 +73,7 @@
 | created_at    | datetime  | not null, default: `now()` |
 
 * `user_id` references `users` table
-* `musician_id` references `musicians` table
+* `musician_id` references `users` table
 
 ## `comments`
 
