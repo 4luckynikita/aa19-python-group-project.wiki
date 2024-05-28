@@ -1,4 +1,4 @@
-# **Database Schema**
+![Schema](https://github.com/4luckynikita/aa19-python-group-project/blob/erik/react-vite/public/BeatRate%20Schema.png)# **Database Schema**
 
 ## `users`
 
