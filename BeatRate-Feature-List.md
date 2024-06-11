@@ -8,18 +8,18 @@
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (posting reviews for albums and viewing any page other than the landing page).
+* Users can't access any content without logging in and are redirected to the login page
 * Logged in users are directed to the home page
-* Logged out users are directed to the landing page
+* Logged out users are directed to the landing (login/signup) page
 * Signup info for non-musician user: username, email, password, first name, last name, description, and image url
 
 ## 2. New musician creation, log in, log out, and guest/demo login
 
 * Musicians can sign up, log in, and log out.
 * Musicians use a demo log in to try the site.
-* Musicians can't use certain features without logging in (editing, deleting, managing profile, and viewing any page other than the landing page).
+* Musicians can't use features without logging in (viewing any page other than the landing page).
 * Musicians are directed to their musician profile page on log in and the home page on sign up.
-* Logged out Musicians are directed to the landing page.
+* Logged out Musicians are redirected to the landing page.
 * Signup info for musician user: musician/band name, email, password, description, genre, and image url
 
 ## 3. Reviews
@@ -27,8 +27,8 @@
 * Logged in non-musician users can post a review for albums.
 * Logged in non-musician users can edit their own reviews.
 * Logged in non-musician users delete their own reviews.
-* All users can view all reviews for all albums when visiting musicians profile
-* After adding a review for an album, the page reveals reviews for that album when submitting review
+* All users can view all reviews for all albums when visiting musician's profile
+* After adding a review for an album, the modal closes and the new review appears on the page
 * While on musician profile, clicking on the musician's album, reveals reviews for only that album
 
 ## 4. Albums
@@ -36,7 +36,7 @@
 * Logged in musicians can add albums to their profile page
 * Logged in musicians can edit their own albums.
 * Logged in musicians can delete their own albums.
-* All albums are viewable on the musicians profile page
+* All albums are viewable on the musician's profile page
 
 ## 5. Songs
 
