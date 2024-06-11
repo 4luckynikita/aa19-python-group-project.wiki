@@ -1,5 +1,3 @@
-# BeatRate Feature List
-
 ## Our project, BeatRate, is a music review platform where users can review albums. Musicians can create profiles to share their music and albums. BeatRate connects fans with their favorite artists and enhances music discovery and interaction.
 
 ### BeatRate has two different types of User accounts.  One is a regular user and one is a musician user.  Below, we specify the differences between the two account types.  Required info for each user type is different depending which type of user they signup as.
