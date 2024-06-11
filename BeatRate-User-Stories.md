@@ -101,7 +101,7 @@
 
 ### View Reviews
 
-* As a user, I want to be able to view all reviews for a musician's albums
+* As a logged-in user, I want to be able to view all reviews for a musician's albums
   * When I'm on the musician profile page:
     * I can see all reviews posted by other users.
       * So that I can read and interact with others' opinions.
@@ -154,7 +154,7 @@
 
 ### View Songs
 
-* As a user, I want to be able to view songs within an album.
+* As a logged-in user, I want to be able to view songs within an album.
   * When I'm on my profile page:
     * I can see a list of all songs in the album.
       * So that I can listen to individual tracks.
@@ -177,7 +177,7 @@
 
 ### View Bio
 
-* As a user/musician, I want my bio to be visible on my profile page.
+* As a logged-in user/musician, I want my bio to be visible on my profile page.
   * When I'm on the `/profile` page:
     * I can see my bio displayed.
       * So that others can learn more about me.
